@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mehdi Amer | Professional Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <div class="loader">
+        <div class="loader-content">
+            <div class="loader-logo">M.A</div>
+            <div class="loader-line"></div>
+        </div>
+    </div>
+
+    <nav class="glass-nav">
+        <div class="logo">M.A</div>
+        <ul class="nav-links">
+            <li><a href="#home" data-i18n="nav_home">Home</a></li>
+            <li><a href="#about" data-i18n="nav_about">About</a></li>
+            <li><a href="#skills" data-i18n="nav_skills">Skills</a></li>
+            <li><a href="#experience" data-i18n="nav_experience">Experience</a></li>
+            <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
+        </ul>
+        <div class="lang-switcher">
+            <select id="lang-select">
+                <option value="en" selected>English</option>
+                <option value="ar">العربية</option>
+                <option value="zh">中文</option>
+            </select>
+        </div>
+        <div class="menu-btn">
+            <i data-lucide="menu"></i>
+        </div>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="fade-in" data-i18n="hero_title">مرحباً، أنا <span class="highlight">مهدي عامر</span></h1>
+            <p class="sub-text fade-in-delay" data-i18n="hero_sub">مطور برمجيات خبير بـ 16 لغة برمجة، صاحب خبرة عالمية وشهادة من كوريا الجنوبية.</p>
+            <div class="cta-buttons">
+                <a href="#contact" class="btn primary" data-i18n="btn_contact">تواصل معي</a>
+                <a href="#skills" class="btn secondary" data-i18n="btn_skills">اكتشف مهاراتي</a>
+            </div>
+        </div>
+        <div class="hero-image-container">
+            <img src="DJI_20260102_153516_623.JPG" alt="Mehdi Amer" class="hero-image">
+            <div class="image-overlay"></div>
+        </div>
+    </header>
+
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2 class="section-title" data-i18n="about_title">عن مسيرتي</h2>
+            <div class="about-grid">
+                <div class="about-card glass certificate-card">
+                    <i data-lucide="award" class="card-icon"></i>
+                    <h3 data-i18n="cert_title">شهادة كوريا الجنوبية</h3>
+                    <p data-i18n="cert_desc">فخور بحصولي على شهادة تخصصية من كوريا الجنوبية، والتي تعكس التزامي بالمعايير العالمية في تطوير البرمجيات.</p>
+                </div>
+                <div class="about-card glass experience-card">
+                    <i data-lucide="briefcase" class="card-icon"></i>
+                    <h3 data-i18n="exp_title">خبرة دولية</h3>
+                    <p data-i18n="exp_desc">عملت في عدة شركات تقنية رائدة، حيث ساهمت في بناء أنظمة معقدة وحلول برمجية مبتكرة.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills-section">
+        <div class="container">
+            <h2 class="section-title" data-i18n="skills_title">اللغات الـ 16 التي أتقنها</h2>
+            <div class="skills-grid" id="skills-container">
+                <!-- Will be populated by JS -->
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="experience-section">
+        <div class="container">
+            <h2 class="section-title" data-i18n="timeline_title">محطات في مسيرتي</h2>
+            <div class="timeline">
+                <div class="timeline-item glass">
+                    <div class="time" data-i18n="job1_time">2023 - الحاضر</div>
+                    <h3 data-i18n="job1_title">مطور أول - Global Tech</h3>
+                    <p data-i18n="job1_desc">قيادة فريق التطوير وبناء تطبيقات سحابية قابلة للتوسع.</p>
+                </div>
+                <div class="timeline-item glass">
+                    <div class="time" data-i18n="job2_time">2021 - 2023</div>
+                    <h3 data-i18n="job2_title">مهندس برمجيات - Innovation Hub</h3>
+                    <p data-i18n="job2_desc">تطوير أنظمة الذكاء الاصطناعي ومعالجة البيانات الضخمة.</p>
+                </div>
+                <div class="timeline-item glass">
+                    <div class="time" data-i18n="job3_time">2019 - 2021</div>
+                    <h3 data-i18n="job3_title">مطور واجهات - Creative Systems</h3>
+                    <p data-i18n="job3_desc">تصميم وتنفيذ واجهات مستخدم تفاعلية وعالية الأداء.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="container">
+            <h2 data-i18n="footer_title">لنعمل معاً</h2>
+            <p data-i18n="footer_sub">هل لديك مشروع طموح؟ أنا هنا لتحويله إلى حقيقة.</p>
+            <div class="social-links">
+                <a href="#"><i data-lucide="github"></i></a>
+                <a href="#"><i data-lucide="linkedin"></i></a>
+                <a href="#"><i data-lucide="twitter"></i></a>
+            </div>
+            <p class="copyright">&copy; 2026 <span data-i18n="footer_copy">مهدي عامر. جميع الحقوق محفوظة.</span></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
